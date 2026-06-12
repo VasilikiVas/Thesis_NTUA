@@ -6,11 +6,18 @@ A comprehensive research repository containing implementations of various deep l
 
 This repository contains the code and implementations developed for a thesis project at the National Technical University of Athens (NTUA). The project explores different neural network architectures for processing temporal and spatial video data to advance action recognition and video understanding.
 
-## Research Paper
+## Research Paper & Thesis
 
-This work is based on the research paper presented at **EUSIPCO 2021**:
+This work is based on the research paper and full thesis:
+
+### **Research Paper**
 - **Conference**: European Signal Processing Conference 2021
-- **Paper**: [Available here](https://eurasip.org/Proceedings/Eusipco/Eusipco2021/pdfs/0001431.pdf)
+- **Paper**: [Available on EUSIPCO](https://eurasip.org/Proceedings/Eusipco/Eusipco2021/pdfs/0001431.pdf)
+
+### **Full Thesis Text**
+- **Title**: [Thesis on Video Action Recognition using Deep Learning Models]
+- **Repository**: [NTUA DSpace Repository](http://artemis.cslab.ece.ntua.gr:8080/jspui/handle/123456789/17920)
+- **Institution**: National Technical University of Athens (NTUA)
 
 ## Project Structure
 
@@ -102,6 +109,8 @@ If you use this code in your research, please cite the EUSIPCO 2021 paper:
 }
 ```
 
+For the full thesis, please refer to the [NTUA DSpace Repository](http://artemis.cslab.ece.ntua.gr:8080/jspui/handle/123456789/17920).
+
 ## License
 
 Specify your license here (e.g., MIT, Apache 2.0, etc.)
@@ -110,7 +119,13 @@ Specify your license here (e.g., MIT, Apache 2.0, etc.)
 
 - National Technical University of Athens (NTUA)
 - EUSIPCO 2021 Conference
+- [Thesis Advisor/Supervisors]
+
+## Related Resources
+
+- **NTUA Repository**: [NTUA DSpace](http://artemis.cslab.ece.ntua.gr:8080/jspui/)
+- **EUSIPCO Conference**: [https://eusipco2021.org/](https://eusipco2021.org/)
 
 ---
 
-*Last Updated: September 2025*
+*Last Updated: June 2026*
